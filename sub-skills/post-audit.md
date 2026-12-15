@@ -75,5 +75,5 @@ See `../references/audit-examples.md` for worked examples.
 
 ## Related skills
 
-- `linkedin-humanizer` — aggressive rewrite if audit fails
+- `haross-humanizer` — aggressive rewrite if audit fails
 - `linkedin-post-writer` — regenerate draft using a proven formula

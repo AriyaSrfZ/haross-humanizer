@@ -1,6 +1,6 @@
 # AI-Tell Rules: Tier-Classified Reference
 
-Fifteen rules from the `linkedin-humanizer` package, sorted by what kind of evidence each one actually represents.
+Fifteen rules from the `haross-humanizer` package, sorted by what kind of evidence each one actually represents.
 
 **Tiers:**
 - **Forensic** - real AI signal, undefendable. The model or its template leaked.

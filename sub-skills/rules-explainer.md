@@ -1,6 +1,6 @@
 # LinkedIn Rules Explainer
 
-The educational backbone for the humanizer package. Every rule in `linkedin-humanizer` came from somewhere — Wikipedia's "Signs of AI writing" taxonomy, OriginalityAI's heuristics, GPTZero's stylometry, or 2026 LinkedIn-specific patterns. Some are real forensics (a `[oaicite:0]` marker is undefendable). Some are corporate-speak bans the user wants out for taste reasons. Some are aesthetic overreach — patterns Lincoln, Dickinson, and Didion built careers on, now flagged because GPT-4 happens to use them too.
+The educational backbone for the humanizer package. Every rule in `haross-humanizer` came from somewhere — Wikipedia's "Signs of AI writing" taxonomy, OriginalityAI's heuristics, GPTZero's stylometry, or 2026 LinkedIn-specific patterns. Some are real forensics (a `[oaicite:0]` marker is undefendable). Some are corporate-speak bans the user wants out for taste reasons. Some are aesthetic overreach — patterns Lincoln, Dickinson, and Didion built careers on, now flagged because GPT-4 happens to use them too.
 
 This skill answers a simple question: **for any given rule, is the AI-tell verdict forensic, strict, or aesthetic — and how strong is the defense?**
 
@@ -79,6 +79,6 @@ Examples: a single em dash (Emily Dickinson, Cormac McCarthy), the rule of three
 
 ## Related skills
 
-- `linkedin-humanizer` — applies the rules (this skill explains them)
+- `haross-humanizer` — applies the rules (this skill explains them)
 - `post-audit.md` (sibling) — flags rules in a draft
 - `detector-tester.md` (sibling) — runs OriginalityAI / GPTZero / Pangram against drafts

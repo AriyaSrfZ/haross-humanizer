@@ -107,7 +107,7 @@ Patterns AI uses but humans use legitimately. Banning them blindly catches Hemin
 For LinkedIn posts and comments by founders / creators / serious writers in 2026:
 
 ```
-linkedin-humanizer --mode strict <text>
+haross-humanizer --mode strict <text>
 ```
 
 This applies forensic + strict but leaves aesthetic patterns alone. It catches real AI leakage and corporate-speak without flattening the writer's voice. Aesthetic mode is for the rare case where audience-fit demands maximum scrub (e.g., contributing to Wikipedia, posting in an AI-detection-paranoid academic forum).

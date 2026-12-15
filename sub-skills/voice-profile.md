@@ -8,7 +8,7 @@ user's own writing pasted in. Apify is an optional accelerator, never required.
 ## When this runs
 
 - User says "build my voice profile", "learn my voice", "set up my profile", or
-  invokes `linkedin-humanizer --mode profile`.
+  invokes `haross-humanizer --mode profile`.
 - Also offer it the first time a writing skill runs and finds `filled: no`.
 
 ## Inputs (any one is enough)

@@ -94,7 +94,7 @@ Translation: nobody actually knows. The accusation is a coin flip.
 ## How to run
 
 ```bash
-cd /home/sbulaev/p/linkedin-skills/skills/linkedin-humanizer
+cd .
 python3 scripts/test_detectors.py --text "$(cat draft.txt)"
 ```
 
@@ -128,7 +128,7 @@ pip install -r ../../../requirements-lock.txt
 
 ## Related skills
 
-- `linkedin-humanizer` — rewrites text after a high score (or before, defensively)
+- `haross-humanizer` — rewrites text after a high score (or before, defensively)
 - `post-audit.md` (sibling) — pre-publish check that catches AI tells without relying on detectors
 
 ## What this skill is not
