@@ -1,0 +1,482 @@
+{
+  "source_url": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+  "revid": 1391530170,
+  "checked_at_utc": "2026-12-15T06:58:56Z",
+  "section_count": 79,
+  "sections": [
+    {
+      "index": "1",
+      "level": "2",
+      "line": "Caveats",
+      "anchor": "Caveats"
+    },
+    {
+      "index": "2",
+      "level": "3",
+      "line": "AI detection tools",
+      "anchor": "AI_detection_tools"
+    },
+    {
+      "index": "3",
+      "level": "3",
+      "line": "Your detection ability",
+      "anchor": "Your_detection_ability"
+    },
+    {
+      "index": "4",
+      "level": "2",
+      "line": "Content",
+      "anchor": "Content"
+    },
+    {
+      "index": "5",
+      "level": "3",
+      "line": "Undue emphasis on significance, legacy, and broader trends",
+      "anchor": "Undue_emphasis_on_significance,_legacy,_and_broader_trends"
+    },
+    {
+      "index": "6",
+      "level": "4",
+      "line": "Claims that a topic has influenced discussions about related topics",
+      "anchor": "Claims_that_a_topic_has_influenced_discussions_about_related_topics"
+    },
+    {
+      "index": "7",
+      "level": "3",
+      "line": "Undue emphasis on notability, attribution, and media coverage",
+      "anchor": "Undue_emphasis_on_notability,_attribution,_and_media_coverage"
+    },
+    {
+      "index": "8",
+      "level": "4",
+      "line": "Undue emphasis on identification by primary or tertiary sources",
+      "anchor": "Undue_emphasis_on_identification_by_primary_or_tertiary_sources"
+    },
+    {
+      "index": "9",
+      "level": "4",
+      "line": "Undue emphasis on online presence",
+      "anchor": "Undue_emphasis_on_online_presence"
+    },
+    {
+      "index": "10",
+      "level": "3",
+      "line": "Superficial analyses",
+      "anchor": "Superficial_analyses"
+    },
+    {
+      "index": "11",
+      "level": "3",
+      "line": "Vague expression of connection or association",
+      "anchor": "Vague_expression_of_connection_or_association"
+    },
+    {
+      "index": "12",
+      "level": "3",
+      "line": "Vague attributions and overgeneralization of opinions",
+      "anchor": "Vague_attributions_and_overgeneralization_of_opinions"
+    },
+    {
+      "index": "13",
+      "level": "3",
+      "line": "Outline-like conclusions about challenges and future prospects",
+      "anchor": "Outline-like_conclusions_about_challenges_and_future_prospects"
+    },
+    {
+      "index": "14",
+      "level": "3",
+      "line": "\"Awards and recognition\" section",
+      "anchor": "\"Awards_and_recognition\"_section"
+    },
+    {
+      "index": "15",
+      "level": "2",
+      "line": "Language and grammar",
+      "anchor": "Language_and_grammar"
+    },
+    {
+      "index": "16",
+      "level": "3",
+      "line": "High density of \"AI vocabulary\" words",
+      "anchor": "High_density_of_\"AI_vocabulary\"_words"
+    },
+    {
+      "index": "17",
+      "level": "3",
+      "line": "Avoidance of basic copulatives (\"is\"/\"are\" phrases)",
+      "anchor": "Avoidance_of_basic_copulatives_(\"is\"/\"are\"_phrases)"
+    },
+    {
+      "index": "18",
+      "level": "3",
+      "line": "Negative parallelisms",
+      "anchor": "Negative_parallelisms"
+    },
+    {
+      "index": "19",
+      "level": "4",
+      "line": "Not just X, but also Y",
+      "anchor": "Not_just_X,_but_also_Y"
+    },
+    {
+      "index": "20",
+      "level": "4",
+      "line": "Not X, but Y",
+      "anchor": "Not_X,_but_Y"
+    },
+    {
+      "index": "21",
+      "level": "4",
+      "line": "Y rather than X",
+      "anchor": "Y_rather_than_X"
+    },
+    {
+      "index": "22",
+      "level": "3",
+      "line": "Leads treating Wikipedia lists or broad article titles as proper nouns",
+      "anchor": "Leads_treating_Wikipedia_lists_or_broad_article_titles_as_proper_nouns"
+    },
+    {
+      "index": "23",
+      "level": "3",
+      "line": "Rule of three",
+      "anchor": "Rule_of_three"
+    },
+    {
+      "index": "24",
+      "level": "2",
+      "line": "Style",
+      "anchor": "Style"
+    },
+    {
+      "index": "25",
+      "level": "2",
+      "line": "Communication intended for the user",
+      "anchor": "Communication_intended_for_the_user"
+    },
+    {
+      "index": "26",
+      "level": "3",
+      "line": "Collaborative communication",
+      "anchor": "Collaborative_communication"
+    },
+    {
+      "index": "27",
+      "level": "3",
+      "line": "Hedging disclaimers about source availability and recommended usage",
+      "anchor": "Hedging_disclaimers_about_source_availability_and_recommended_usage"
+    },
+    {
+      "index": "28",
+      "level": "4",
+      "line": "Mid-2026\u2013present",
+      "anchor": "Mid-2026\u2013present"
+    },
+    {
+      "index": "29",
+      "level": "4",
+      "line": "2024\u20132025",
+      "anchor": "2024\u20132025"
+    },
+    {
+      "index": "30",
+      "level": "4",
+      "line": "2023\u20132024",
+      "anchor": "2023\u20132024"
+    },
+    {
+      "index": "31",
+      "level": "3",
+      "line": "Phrasal templates and placeholder text",
+      "anchor": "Phrasal_templates_and_placeholder_text"
+    },
+    {
+      "index": "32",
+      "level": "4",
+      "line": "Date placeholders",
+      "anchor": "Date_placeholders"
+    },
+    {
+      "index": "33",
+      "level": "4",
+      "line": "URL placeholders",
+      "anchor": "URL_placeholders"
+    },
+    {
+      "index": "34",
+      "level": "3",
+      "line": "Editing instructions/annotations in HTML comments",
+      "anchor": "Editing_instructions/annotations_in_HTML_comments"
+    },
+    {
+      "index": "35",
+      "level": "2",
+      "line": "Markup irregularities",
+      "anchor": "Markup_irregularities"
+    },
+    {
+      "index": "36",
+      "level": "2",
+      "line": "Citations",
+      "anchor": "Citations"
+    },
+    {
+      "index": "37",
+      "level": "3",
+      "line": "Broken external links",
+      "anchor": "Broken_external_links"
+    },
+    {
+      "index": "38",
+      "level": "3",
+      "line": "Invalid DOI and ISBNs",
+      "anchor": "Invalid_DOI_and_ISBNs"
+    },
+    {
+      "index": "39",
+      "level": "3",
+      "line": "DOIs that lead to unrelated articles",
+      "anchor": "DOIs_that_lead_to_unrelated_articles"
+    },
+    {
+      "index": "40",
+      "level": "3",
+      "line": "Book citations without page numbers or URLs",
+      "anchor": "Book_citations_without_page_numbers_or_URLs"
+    },
+    {
+      "index": "41",
+      "level": "3",
+      "line": "Incorrect or unconventional use of references",
+      "anchor": "Incorrect_or_unconventional_use_of_references"
+    },
+    {
+      "index": "42",
+      "level": "3",
+      "line": "utm_source=",
+      "anchor": "utm_source="
+    },
+    {
+      "index": "43",
+      "level": "4",
+      "line": "Links to searches",
+      "anchor": "Links_to_searches"
+    },
+    {
+      "index": "44",
+      "level": "3",
+      "line": "Named references declared in references section but unused in article body",
+      "anchor": "Named_references_declared_in_references_section_but_unused_in_article_body"
+    },
+    {
+      "index": "45",
+      "level": "2",
+      "line": "Comment-specific indicators",
+      "anchor": "Comment-specific_indicators"
+    },
+    {
+      "index": "46",
+      "level": "2",
+      "line": "Edit summaries",
+      "anchor": "Edit_summaries"
+    },
+    {
+      "index": "47",
+      "level": "3",
+      "line": "General examples",
+      "anchor": "General_examples"
+    },
+    {
+      "index": "48",
+      "level": "3",
+      "line": "Canned assurance of adherence to Wikipedia policies and guidelines",
+      "anchor": "Canned_assurance_of_adherence_to_Wikipedia_policies_and_guidelines"
+    },
+    {
+      "index": "49",
+      "level": "3",
+      "line": "Specific mentions of \"preserved\" or \"retained\" information, \"avoided\" mistakes, and other procedural statements",
+      "anchor": "Specific_mentions_of_\"preserved\"_or_\"retained\"_information,_\"avoided\"_mistakes,_and_other_procedural_statements"
+    },
+    {
+      "index": "50",
+      "level": "3",
+      "line": "Overemphasis on presence/reliability of citations",
+      "anchor": "Overemphasis_on_presence/reliability_of_citations"
+    },
+    {
+      "index": "51",
+      "level": "3",
+      "line": "Overemphasis on parameter/template names and markup idiosyncracies",
+      "anchor": "Overemphasis_on_parameter/template_names_and_markup_idiosyncracies"
+    },
+    {
+      "index": "52",
+      "level": "3",
+      "line": "Reference to AfC review",
+      "anchor": "Reference_to_AfC_review"
+    },
+    {
+      "index": "53",
+      "level": "2",
+      "line": "Miscellaneous",
+      "anchor": "Miscellaneous"
+    },
+    {
+      "index": "54",
+      "level": "3",
+      "line": "Pronounced shift in writing style",
+      "anchor": "Pronounced_shift_in_writing_style"
+    },
+    {
+      "index": "55",
+      "level": "3",
+      "line": "\"Submission statements\" in AfC drafts",
+      "anchor": "\"Submission_statements\"_in_AfC_drafts"
+    },
+    {
+      "index": "56",
+      "level": "3",
+      "line": "Pre-placed maintenance templates",
+      "anchor": "Pre-placed_maintenance_templates"
+    },
+    {
+      "index": "57",
+      "level": "3",
+      "line": "Canned user pages",
+      "anchor": "Canned_user_pages"
+    },
+    {
+      "index": "58",
+      "level": "3",
+      "line": "Permissions gaming",
+      "anchor": "Permissions_gaming"
+    },
+    {
+      "index": "59",
+      "level": "3",
+      "line": "Differences between LLMs",
+      "anchor": "Differences_between_LLMs"
+    },
+    {
+      "index": "60",
+      "level": "3",
+      "line": "Biases in content",
+      "anchor": "Biases_in_content"
+    },
+    {
+      "index": "61",
+      "level": "2",
+      "line": "Signs of human writing",
+      "anchor": "Signs_of_human_writing"
+    },
+    {
+      "index": "62",
+      "level": "3",
+      "line": "Age of text relative to ChatGPT launch",
+      "anchor": "Age_of_text_relative_to_ChatGPT_launch"
+    },
+    {
+      "index": "63",
+      "level": "3",
+      "line": "Ability to explain one's own editorial choices",
+      "anchor": "Ability_to_explain_one's_own_editorial_choices"
+    },
+    {
+      "index": "64",
+      "level": "3",
+      "line": "Syntax",
+      "anchor": "Syntax"
+    },
+    {
+      "index": "65",
+      "level": "2",
+      "line": "Ineffective indicators",
+      "anchor": "Ineffective_indicators"
+    },
+    {
+      "index": "66",
+      "level": "2",
+      "line": "Historical indicators",
+      "anchor": "Historical_indicators"
+    },
+    {
+      "index": "67",
+      "level": "3",
+      "line": "Promotional and advertisement-like language (2023\u20132025)",
+      "anchor": "Promotional_and_advertisement-like_language_(2023\u20132025)"
+    },
+    {
+      "index": "68",
+      "level": "3",
+      "line": "Statements about knowledge cutoffs (2022\u20132023)",
+      "anchor": "Statements_about_knowledge_cutoffs_(2022\u20132023)"
+    },
+    {
+      "index": "69",
+      "level": "3",
+      "line": "Section summaries",
+      "anchor": "Section_summaries"
+    },
+    {
+      "index": "70",
+      "level": "3",
+      "line": "Prompt refusal",
+      "anchor": "Prompt_refusal"
+    },
+    {
+      "index": "71",
+      "level": "3",
+      "line": "Overuse of em dashes (2022\u2013September 2026)",
+      "anchor": "Overuse_of_em_dashes_(2022\u2013September_2026)"
+    },
+    {
+      "index": "72",
+      "level": "3",
+      "line": "Abrupt cut offs",
+      "anchor": "Abrupt_cut_offs"
+    },
+    {
+      "index": "73",
+      "level": "3",
+      "line": "Outdated <i>access-date</i> parameters",
+      "anchor": "Outdated_access-date_parameters"
+    },
+    {
+      "index": "74",
+      "level": "3",
+      "line": "Lexical diversity/elegant variation",
+      "anchor": "Lexical_diversity/elegant_variation"
+    },
+    {
+      "index": "75",
+      "level": "2",
+      "line": "See also",
+      "anchor": "See_also"
+    },
+    {
+      "index": "76",
+      "level": "2",
+      "line": "Notes",
+      "anchor": "Notes"
+    },
+    {
+      "index": "77",
+      "level": "2",
+      "line": "References",
+      "anchor": "References"
+    },
+    {
+      "index": "78",
+      "level": "2",
+      "line": "Further reading",
+      "anchor": "Further_reading"
+    },
+    {
+      "index": "79",
+      "level": "2",
+      "line": "External links",
+      "anchor": "External_links"
+    }
+  ]
+}

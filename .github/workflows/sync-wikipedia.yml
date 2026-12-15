@@ -1,0 +1,35 @@
+name: Sync Wikipedia AI Cleanup Patterns
+
+on:
+  schedule:
+    - cron: "0 6 */3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check Wikipedia Signs of AI Writing
+        run: python3 scripts/check_wikipedia_updates.py
+
+      - name: Commit updated sync state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add references/wikipedia-sync-state.json references/wikipedia-sections.md
+          if git diff --cached --quiet; then
+            echo "No changes to sync state."
+          else
+            git commit -m "chore(sync): update Wikipedia Signs of AI Writing state"
+            git push
+          fi

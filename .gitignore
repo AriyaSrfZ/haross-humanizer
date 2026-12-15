@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.env
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
