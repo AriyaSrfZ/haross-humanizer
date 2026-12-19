@@ -1,9 +1,9 @@
 # Wikipedia: Signs of AI Writing — Tracked Sections
 
 - **Source:** https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
-- **Latest Revision ID:** `1391844861`
-- **Last Checked (UTC):** `2026-12-16T16:52:27Z`
-- **Section Count:** 79
+- **Latest Revision ID:** `1392334373`
+- **Last Checked (UTC):** `2026-12-19T11:40:09Z`
+- **Section Count:** 81
 
 ## Sections
 
@@ -24,6 +24,7 @@
   - Language and grammar (`#Language_and_grammar`)
     - High density of "AI vocabulary" words (`#High_density_of_"AI_vocabulary"_words`)
     - Avoidance of basic copulatives ("is"/"are" phrases) (`#Avoidance_of_basic_copulatives_("is"/"are"_phrases)`)
+    - Avoidance of penguin comparisons (`#Avoidance_of_penguin_comparisons`)
     - Negative parallelisms (`#Negative_parallelisms`)
       - Not just X, but also Y (`#Not_just_X,_but_also_Y`)
       - Not X, but Y (`#Not_X,_but_Y`)
@@ -44,6 +45,7 @@
   - Markup irregularities (`#Markup_irregularities`)
   - Citations (`#Citations`)
     - Broken external links (`#Broken_external_links`)
+    - Complete citations with incomplete links (`#Complete_citations_with_incomplete_links`)
     - Invalid DOI and ISBNs (`#Invalid_DOI_and_ISBNs`)
     - DOIs that lead to unrelated articles (`#DOIs_that_lead_to_unrelated_articles`)
     - Book citations without page numbers or URLs (`#Book_citations_without_page_numbers_or_URLs`)

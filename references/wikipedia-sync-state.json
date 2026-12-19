@@ -1,8 +1,8 @@
 {
   "source_url": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
-  "revid": 1391844861,
-  "checked_at_utc": "2026-12-16T16:52:27Z",
-  "section_count": 79,
+  "revid": 1392334373,
+  "checked_at_utc": "2026-12-19T11:40:09Z",
+  "section_count": 81,
   "sections": [
     {
       "index": "1",
@@ -105,6 +105,12 @@
       "level": "3",
       "line": "Avoidance of basic copulatives (\"is\"/\"are\" phrases)",
       "anchor": "Avoidance_of_basic_copulatives_(\"is\"/\"are\"_phrases)"
+    },
+    {
+      "index": "",
+      "level": "3",
+      "line": "Avoidance of penguin comparisons",
+      "anchor": "Avoidance_of_penguin_comparisons"
     },
     {
       "index": "18",
@@ -229,251 +235,257 @@
     {
       "index": "38",
       "level": "3",
+      "line": "Complete citations with incomplete links",
+      "anchor": "Complete_citations_with_incomplete_links"
+    },
+    {
+      "index": "39",
+      "level": "3",
       "line": "Invalid DOI and ISBNs",
       "anchor": "Invalid_DOI_and_ISBNs"
     },
     {
-      "index": "39",
+      "index": "40",
       "level": "3",
       "line": "DOIs that lead to unrelated articles",
       "anchor": "DOIs_that_lead_to_unrelated_articles"
     },
     {
-      "index": "40",
+      "index": "41",
       "level": "3",
       "line": "Book citations without page numbers or URLs",
       "anchor": "Book_citations_without_page_numbers_or_URLs"
     },
     {
-      "index": "41",
+      "index": "42",
       "level": "3",
       "line": "Incorrect or unconventional use of references",
       "anchor": "Incorrect_or_unconventional_use_of_references"
     },
     {
-      "index": "42",
+      "index": "43",
       "level": "3",
       "line": "utm_source=",
       "anchor": "utm_source="
     },
     {
-      "index": "43",
+      "index": "44",
       "level": "4",
       "line": "Links to searches",
       "anchor": "Links_to_searches"
     },
     {
-      "index": "44",
+      "index": "45",
       "level": "3",
       "line": "Named references declared in references section but unused in article body",
       "anchor": "Named_references_declared_in_references_section_but_unused_in_article_body"
     },
     {
-      "index": "45",
+      "index": "46",
       "level": "2",
       "line": "Comment-specific indicators",
       "anchor": "Comment-specific_indicators"
     },
     {
-      "index": "46",
+      "index": "47",
       "level": "2",
       "line": "Edit summaries",
       "anchor": "Edit_summaries"
     },
     {
-      "index": "47",
+      "index": "48",
       "level": "3",
       "line": "General examples",
       "anchor": "General_examples"
     },
     {
-      "index": "48",
+      "index": "49",
       "level": "3",
       "line": "Canned assurance of adherence to Wikipedia policies and guidelines",
       "anchor": "Canned_assurance_of_adherence_to_Wikipedia_policies_and_guidelines"
     },
     {
-      "index": "49",
+      "index": "50",
       "level": "3",
       "line": "Specific mentions of \"preserved\" or \"retained\" information, \"avoided\" mistakes, and other procedural statements",
       "anchor": "Specific_mentions_of_\"preserved\"_or_\"retained\"_information,_\"avoided\"_mistakes,_and_other_procedural_statements"
     },
     {
-      "index": "50",
+      "index": "51",
       "level": "3",
       "line": "Overemphasis on presence/reliability of citations",
       "anchor": "Overemphasis_on_presence/reliability_of_citations"
     },
     {
-      "index": "51",
+      "index": "52",
       "level": "3",
       "line": "Overemphasis on parameter/template names and markup idiosyncracies",
       "anchor": "Overemphasis_on_parameter/template_names_and_markup_idiosyncracies"
     },
     {
-      "index": "52",
+      "index": "53",
       "level": "3",
       "line": "Reference to AfC review",
       "anchor": "Reference_to_AfC_review"
     },
     {
-      "index": "53",
+      "index": "54",
       "level": "2",
       "line": "Miscellaneous",
       "anchor": "Miscellaneous"
     },
     {
-      "index": "54",
+      "index": "55",
       "level": "3",
       "line": "Pronounced shift in writing style",
       "anchor": "Pronounced_shift_in_writing_style"
     },
     {
-      "index": "55",
+      "index": "56",
       "level": "3",
       "line": "\"Submission statements\" in AfC drafts",
       "anchor": "\"Submission_statements\"_in_AfC_drafts"
     },
     {
-      "index": "56",
+      "index": "57",
       "level": "3",
       "line": "Pre-placed maintenance templates",
       "anchor": "Pre-placed_maintenance_templates"
     },
     {
-      "index": "57",
+      "index": "58",
       "level": "3",
       "line": "Canned user pages",
       "anchor": "Canned_user_pages"
     },
     {
-      "index": "58",
+      "index": "59",
       "level": "3",
       "line": "Permissions gaming",
       "anchor": "Permissions_gaming"
     },
     {
-      "index": "59",
+      "index": "60",
       "level": "3",
       "line": "Differences between LLMs",
       "anchor": "Differences_between_LLMs"
     },
     {
-      "index": "60",
+      "index": "61",
       "level": "3",
       "line": "Biases in content",
       "anchor": "Biases_in_content"
     },
     {
-      "index": "61",
+      "index": "62",
       "level": "2",
       "line": "Signs of human writing",
       "anchor": "Signs_of_human_writing"
     },
     {
-      "index": "62",
+      "index": "63",
       "level": "3",
       "line": "Age of text relative to ChatGPT launch",
       "anchor": "Age_of_text_relative_to_ChatGPT_launch"
     },
     {
-      "index": "63",
+      "index": "64",
       "level": "3",
       "line": "Ability to explain one's own editorial choices",
       "anchor": "Ability_to_explain_one's_own_editorial_choices"
     },
     {
-      "index": "64",
+      "index": "65",
       "level": "3",
       "line": "Syntax",
       "anchor": "Syntax"
     },
     {
-      "index": "65",
+      "index": "66",
       "level": "2",
       "line": "Ineffective indicators",
       "anchor": "Ineffective_indicators"
     },
     {
-      "index": "66",
+      "index": "67",
       "level": "2",
       "line": "Historical indicators",
       "anchor": "Historical_indicators"
     },
     {
-      "index": "67",
+      "index": "68",
       "level": "3",
       "line": "Promotional and advertisement-like language (2023\u20132025)",
       "anchor": "Promotional_and_advertisement-like_language_(2023\u20132025)"
     },
     {
-      "index": "68",
+      "index": "69",
       "level": "3",
       "line": "Statements about knowledge cutoffs (2022\u20132023)",
       "anchor": "Statements_about_knowledge_cutoffs_(2022\u20132023)"
     },
     {
-      "index": "69",
+      "index": "70",
       "level": "3",
       "line": "Section summaries",
       "anchor": "Section_summaries"
     },
     {
-      "index": "70",
+      "index": "71",
       "level": "3",
       "line": "Prompt refusal",
       "anchor": "Prompt_refusal"
     },
     {
-      "index": "71",
+      "index": "72",
       "level": "3",
       "line": "Overuse of em dashes (2022\u2013September 2026)",
       "anchor": "Overuse_of_em_dashes_(2022\u2013September_2026)"
     },
     {
-      "index": "72",
+      "index": "73",
       "level": "3",
       "line": "Abrupt cut offs",
       "anchor": "Abrupt_cut_offs"
     },
     {
-      "index": "73",
+      "index": "74",
       "level": "3",
       "line": "Outdated <i>access-date</i> parameters",
       "anchor": "Outdated_access-date_parameters"
     },
     {
-      "index": "74",
+      "index": "75",
       "level": "3",
       "line": "Lexical diversity/elegant variation",
       "anchor": "Lexical_diversity/elegant_variation"
     },
     {
-      "index": "75",
+      "index": "76",
       "level": "2",
       "line": "See also",
       "anchor": "See_also"
     },
     {
-      "index": "76",
+      "index": "77",
       "level": "2",
       "line": "Notes",
       "anchor": "Notes"
     },
     {
-      "index": "77",
+      "index": "78",
       "level": "2",
       "line": "References",
       "anchor": "References"
     },
     {
-      "index": "78",
+      "index": "79",
       "level": "2",
       "line": "Further reading",
       "anchor": "Further_reading"
     },
     {
-      "index": "79",
+      "index": "80",
       "level": "2",
       "line": "External links",
       "anchor": "External_links"
