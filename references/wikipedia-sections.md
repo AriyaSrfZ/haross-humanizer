@@ -1,8 +1,8 @@
 # Wikipedia: Signs of AI Writing — Tracked Sections
 
 - **Source:** https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
-- **Latest Revision ID:** `1392986660`
-- **Last Checked (UTC):** `2026-12-25T13:19:20Z`
+- **Latest Revision ID:** `1393530099`
+- **Last Checked (UTC):** `2026-12-28T15:53:40Z`
 - **Section Count:** 81
 
 ## Sections
