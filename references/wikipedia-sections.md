@@ -2,7 +2,7 @@
 
 - **Source:** https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
 - **Latest Revision ID:** `1393990439`
-- **Last Checked (UTC):** `2026-12-31T14:03:54Z`
+- **Last Checked (UTC):** `2027-01-01T14:43:10Z`
 - **Section Count:** 81
 
 ## Sections
